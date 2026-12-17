@@ -1,21 +1,34 @@
 # Galleria Slideshow Site
 
-A responsive art gallery slideshow website.  
-Users can browse a collection of artworks, view details about each painting, and navigate through the gallery as a slideshow.
+A responsive art gallery website designed for exploring a collection of famous artworks through an interactive slideshow experience.
+
+The application allows users to browse the gallery, open individual artwork pages, view detailed information about each painting, and navigate smoothly between artworks.
 
 ## Overview
 
-This project was built as a Frontend Mentor challenge.  
-The main goal was to practice creating a responsive layout, working with components, displaying gallery data, and building slideshow navigation.
+Galleria Slideshow Site provides a clean and visually focused interface for presenting artwork online.
+
+Gallery data is stored in JSON and dynamically rendered with JavaScript. Each artwork includes its title, artist, images, description, and additional information.
+
+The interface adapts to different screen sizes, providing a consistent browsing experience across mobile, tablet, and desktop devices.
 
 ## Features
 
-- View a gallery of artworks
-- Open artwork details
-- Navigate between slides
-- View artwork images, titles, artists, and descriptions
-- Responsive design for mobile, tablet, and desktop screens
-- Clean and modern user interface
+- Browse a collection of artworks
+
+- View detailed information about each painting
+
+- Navigate between artworks using slideshow controls
+
+- Display artwork titles, artists, descriptions, and images
+
+- Dynamically render gallery content from JSON data
+
+- Responsive layout for mobile, tablet, and desktop screens
+
+- Multi-page navigation
+
+- Clean and minimal gallery interface
 
 ## Technologies Used
 - HTML
@@ -47,22 +60,21 @@ galleria-slideshow-site/
 - src/counter.js — slideshow or counter logic
 - src/style.css — main styles
 
-## What I Learned
-While building this project, I practiced:
-- creating a multi-page website
-- working with JavaScript modules
-- loading and using data from a JSON file
-- rendering content dynamically
-- creating slideshow navigation
-- organizing files in a project
-- building responsive layouts
+## Functionality
+The main gallery page dynamically displays artworks using data loaded from data.json.
+
+Users can select an artwork to open its dedicated detail page, where additional information about the painting and artist is displayed.
+
+Slideshow navigation allows users to move between artworks while keeping track of their current position in the collection.
+
+The responsive layout automatically adjusts the gallery presentation and artwork details for different screen sizes.
 
   ## Links
 - Repository: https://github.com/Alla1965/galleria-slideshow-site
 - Live Site: https://galleria-slideshow-site-beta.vercel.app
 
 ## Author
-- GitHub - Alla1965
-- Frontend Mentor - Alla1965
+ GitHub - Alla1965
+
 
 
