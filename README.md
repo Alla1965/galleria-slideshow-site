@@ -74,7 +74,7 @@ The responsive layout automatically adjusts the gallery presentation and artwork
 - Live Site: https://galleria-slideshow-site-beta.vercel.app
 
 ## Author
- GitHub - Alla1965
+ GitHub - [Alla1965](https://github.com/Alla1965)
 
 
 
