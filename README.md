@@ -6,8 +6,6 @@ The application allows users to browse the gallery, open individual artwork page
 
 ## Overview
 
-Galleria Slideshow Site provides a clean and visually focused interface for presenting artwork online.
-
 Gallery data is stored in JSON and dynamically rendered with JavaScript. Each artwork includes its title, artist, images, description, and additional information.
 
 The interface adapts to different screen sizes, providing a consistent browsing experience across mobile, tablet, and desktop devices.
